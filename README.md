@@ -4,7 +4,9 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 
 ### Basic Excel
 
-#### Project 1: Bike Store Sales Analysis
+<details>
+<summary><b> Project 1: Bike Store Sales Analysis</summary>
+<br>
 
 **Tool Used:** Microsoft Excel (Pivot Tables)
 
@@ -19,7 +21,7 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 * **Revenue Analysis by Country & Year:** A Pivot Table summarising total revenue performance across key international markets from 2011 to 2016.
   
   ![Revenue Pivot Table](https://github.com/bberhe92/DataAnalystPortfolioProjects/blob/e8f1b654e1078a61b7ff32e3b0cce2408122563c/Visuals/revenue-pivot.png
-)
+  
 
 * **Financial Summary & Demographics:** Aggregated metrics for total revenue, cost, profit, and custom calculated fields, complete with gender filtering to evaluate audience segments.
   
