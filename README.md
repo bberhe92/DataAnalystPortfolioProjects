@@ -2,7 +2,7 @@
 
 ## This repository contains my Data Analytics portfolio projects, covering SQL, Excel, and Power BI.
 
-### **Excel**
+### **Basic Excel**
 
 ### Project 1: Bike Store Sales in Europe
 
