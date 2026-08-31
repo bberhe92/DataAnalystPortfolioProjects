@@ -50,3 +50,26 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 
 </details>
   
+<details>
+<summary><b> Project 3: Cleaning Data</summary>
+<br>
+
+**Tool Used:** Microsoft Excel (Text Functions, Data Tools, Formatting)
+
+**Dataset:** US Presidents Historical Record
+
+**Overview:** Cleaned and standardized a messy raw dataset containing inconsistent text casing, extra spacing, duplicate records, and improperly formatted fields.
+
+**Before Cleaning (Raw Data):**
+![Uncleaned Data](https://github.com/bberhe92/DataAnalystPortfolioProjects/blob/48c322dc508b2874c6e37edbb267b33774496cc4/Visuals/Data_Cleaning_1.png)
+
+**After Cleaning (Processed Data):**
+![Cleaned Data](https://github.com/bberhe92/DataAnalystPortfolioProjects/blob/48c322dc508b2874c6e37edbb267b33774496cc4/Visuals/Data_Cleaning_2.png)
+
+**Key Cleaning Techniques Applied:**
+* **`PROPER()`:** Corrected text casing for name columns (e.g., converting lowercase `john adams` and uppercase `JAMES MONROE` to proper title case).
+* **`TRIM()`:** Removed irregular trailing and double spaces throughout text fields.
+* **Remove Duplicates:** Identified and removed duplicate rows (e.g., duplicate entries for `Woodrow Wilson` and `Barack Obama`).
+* **Format Changes & Filtering:** Applied consistent Currency formatting to salary values, standardized Date formats across columns, and added interactive Filter headers.
+
+</details>
