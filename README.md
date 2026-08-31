@@ -73,3 +73,27 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 * **Format Changes & Filtering:** Applied consistent Currency formatting to salary values, standardized Date formats across columns, and added interactive Filter headers.
 
 </details>
+
+<details>
+<summary><b> Project 4: Bike Sales Data Analysis & Excel Dashboard</summary>
+<br>
+
+**Tool Used:** Microsoft Excel (Pivot Tables, Pivot Charts, Slicers, Data Cleaning)
+
+### **Business Recommendation & Executive Summary**
+This project showcases how Excel can easily handle end-to-end data analysis. By turning messy spreadsheet rows into a clear visual story, I found that middle-aged people with short work commutes are the best target audience for future marketing campaigns.
+
+### 📊 **Final Interactive Dashboard**
+![Excel Bike Sales Dashboard](https://github.com/bberhe92/DataAnalystPortfolioProjects/blob/22de46cf77db7ee944574d6e1943f6a67b99f37b/Visuals/Final_Dashboard.png)
+
+---
+
+### 🧮 **Pivot Tables & Underlying Analytics**
+![Pivot Tables Sheet](https://github.com/bberhe92/DataAnalystPortfolioProjects/blob/22de46cf77db7ee944574d6e1943f6a67b99f37b/Visuals/Dashboard_analysis.png)
+
+**Key Takeaways:**
+* **Income:** Bike buyers earn higher average incomes across both genders.
+* **Commute Distance:** Purchasing peaks for short commutes (0–1 miles) and drops off as distance increases.
+* **Demographics:** Middle-aged customers represent the largest segment of buyers.
+
+</details>
