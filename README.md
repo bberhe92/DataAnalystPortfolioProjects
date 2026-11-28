@@ -1,11 +1,11 @@
 # Portfolio Projects
 
-This repository contains my Data Analytics portfolio projects, covering SQL, Excel, and Power BI.
+This repository contains my Data Analytics portfolio projects, covering SQL, Excel.
 
 ### Basic Excel
 
 <details>
-<summary><b> Project 1: Bike Store Sales Analysis</summary>
+<summary><b> Project 1: Bike Store Sales Analysis</b></summary>
 <br>
 
 **Tool Used:** Microsoft Excel (Pivot Tables)
@@ -51,7 +51,7 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 </details>
   
 <details>
-<summary><b> Project 3: Cleaning Data</summary>
+<summary><b> Project 3: Cleaning Data</b></summary>
 <br>
 
 **Tool Used:** Microsoft Excel (Text Functions, Data Tools, Formatting)
@@ -75,7 +75,7 @@ This repository contains my Data Analytics portfolio projects, covering SQL, Exc
 </details>
 
 <details>
-<summary><b> Project 4: Bike Sales Data Analysis & Excel Dashboard</summary>
+<summary><b> Project 4: Bike Sales Data Analysis & Excel Dashboard</b></summary>
 <br>
 
 **Tool Used:** Microsoft Excel (Pivot Tables, Pivot Charts, Slicers, Data Cleaning)
