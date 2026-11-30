@@ -3,7 +3,7 @@
 **Tool used:** MySQL (MySQL Workbench)
 **Skills shown:** data cleaning, window functions (`ROW_NUMBER`, `DENSE_RANK`), CTEs, aggregation, data type conversion, exploratory analysis
 
-> **Credit:** This started as a guided project following Alex the Analyst's MySQL series ([source](https://github.com/AlexTheAnalyst/MySQL-YouTube-Series)). The cleaning decisions for my version of the data, the data type fixes, the write-up and the three extension questions in Section 4 are my own work.
+> **Credit:** This started as a guided project following Alex the Analyst's MySQL series ([source](https://github.com/AlexTheAnalyst/MySQL-YouTube-Series)). I made the cleaning decisions for my version of the data, the data type fixes, the write-up, and the three extension questions in Section 4.
 
 ## 1. Question and data
 
@@ -24,18 +24,18 @@ I worked on a staging copy and left the raw table untouched.
 | Industry | Set one blank industry (Appsmith) to `Other` | 1 row |
 | Missing figures | **Kept** the 654 rows with no layoff total or percentage | See decision below |
 
-![Duplicates found before deleting](images/01-duplicates-found.png)
+![Duplicates found before deleting](01-duplicates-found.png)
 
-![Final column types](images/04-data-types.png)
+![Final column types](04-data-types.png)
 
-**Why I kept the 654 rows with no layoff figures (about 16%):** `SUM()` and `MAX()` ignore `NULL`s, so they do not change any totals, and the rows still count towards company and industry numbers. Where a query needs real figures I filter them out. The cost is that every total below is a **minimum**, because those layoffs have no recorded size.
+**Why I kept the 654 rows with no layoff figures (about 16%):** `SUM()` and `MAX()` ignore `NULL`s, so they do not change any totals, and the rows still count towards company and industry numbers. Where a query needs real figures, I filter them out. The cost is that every total below is a **minimum**, because those layoffs have no recorded size.
 
 ## 3. Findings: size, industries and time (`02_exploratory_analysis.sql`)
 
 - The largest single layoff event in the data was **22,000** people, and the highest share of a workforce laid off was **100%**.
 - Largest total layoffs by company: **Amazon (59,810), Intel (43,167), Meta (35,700), Microsoft (35,355), Cisco (18,521)**.
 - By industry, **Retail (106,921)** and **Consumer (92,338)** had the most layoffs, followed by **Other (86,393)**, Transportation (68,363), Hardware (58,915) and Finance (58,449). Because "Other" is a catch-all label, the clearest sector results are Retail and Consumer.
-- By country, the **United States** accounts for **568,985** layoffs, about 72% of the 787,222 recorded in total, far ahead of India (59,216), Germany (30,904), the United Kingdom (20,429) and Sweden (19,929). This reflects what the dataset covers as well as real activity.
+- By country, the **United States** accounts for **568,985** layoffs, about 72% of the 787,222 recorded in total, far ahead of India (59,216), Germany (30,904), the United Kingdom (20,429) and Sweden (19,929). This reflects both what the dataset covers and real activity.
 - By year, layoffs peaked in **2023 at 214,065**, about 42% above 2022 (150,541). They then fell to 128,592 in 2024 and 107,593 in 2025, roughly half the 2023 peak. 2021 was the quietest year (15,810), and 2020 (70,735) and 2026 (99,886) are partial years.
 
 ## 4. My own questions
@@ -46,7 +46,7 @@ I worked on a staging copy and left the raw table untouched.
 
 ### Q2. Which industry had the most layoffs each year?
 
-![Top industry per year](images/10-q2-top-industry.png)
+![Top industry per year](10-q2-top-industry.png)
 
 | Year | Top industry | Total laid off |
 |---|---|---|
@@ -64,7 +64,7 @@ I worked on a staging copy and left the raw table untouched.
 
 I grouped layoff events into funding bands (low: under $100 million raised, medium: $100 million to under $1 billion, high: $1 billion and over) and compared the average share of staff laid off.
 
-![Average share laid off by funding band, excluding 100% layoffs](images/12-q3-excluding-100pct.png)
+![Average share laid off by funding band, excluding 100% layoffs](12-q3-excluding-100pct.png)
 
 | Funding band | Rows | Average share laid off (excl. 100% layoffs) | Including 100% layoffs |
 |---|---|---|---|
